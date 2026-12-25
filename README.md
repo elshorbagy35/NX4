@@ -1,7 +1,6 @@
 # NX4 Cloud Store
 
-Signed catalog for NX4 Store (Hyundai Tucson Gen5W). Own packages only;
-creator packages are not redistributed here.
+Signed catalog for NX4 Store (Hyundai Tucson Gen5W).
 
 - `catalog.json` + `catalog.json.sig`: RSA-signed catalog. The Store app
   pins the public key and verifies the signature plus per-package SHA-256
