@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 12,
+  "catalogVersion": 13,
   "packages": [
     {
-      "changelog": "V0.1.6 vc7 cleaned, auto font, retry",
+      "changelog": "V0.1.7 vc8 no auto keyboard on open",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "NX4 Store",
-      "sha256": "78ce2a0550955e0ccd86c12c1d505d9ccc3ca3cb222bdc4f6f06079c58b33216",
-      "size": 59364,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.6-vc7-nemesis-package.zip.b64",
-      "version": "0.1.6",
-      "versionCode": 7
+      "sha256": "98a82b5722136114f041096a3b1d33a3a31dc3d57526e6ec25c6d0abcf4c6241",
+      "size": 60172,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.7-vc8-nemesis-package.zip.b64",
+      "version": "0.1.7",
+      "versionCode": 8
     },
     {
       "changelog": "vc235 V2.0.1 version bump, updates over vc234",
