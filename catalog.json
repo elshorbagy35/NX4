@@ -1,0 +1,114 @@
+{
+  "catalogVersion": 11,
+  "packages": [
+    {
+      "changelog": "Public catalog, no account needed",
+      "descriptor": "1.2",
+      "id": "com.nx4cloudstore",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Store",
+      "sha256": "0a76182d8fe5b123a6a7e44be2dc6827a6aab92b080c359921c32938a61edb5e",
+      "size": 59489,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.5-vc6-nemesis-package.zip.b64",
+      "version": "0.1.5",
+      "versionCode": 6
+    },
+    {
+      "changelog": "vc235 V2.0.1 version bump, updates over vc234",
+      "descriptor": "1.2",
+      "id": "com.elshorbagy.nperformance",
+      "minNemesis": "1.17.4",
+      "name": "N-Performance",
+      "sha256": "b7aae4a52c122eca9a7d8afc8588fdf6c4c461dec516af5ac72473fc23929668",
+      "size": 2647676,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.elshorbagy.nperformance-2.0.1-nemesis-package.zip.b64",
+      "version": "2.0.1",
+      "versionCode": 235
+    },
+    {
+      "changelog": "VC36 NDash lessons applied",
+      "descriptor": "1.2",
+      "id": "com.ntucson",
+      "minNemesis": "1.17.4",
+      "name": "N-TUCSON",
+      "sha256": "3ec9268f7df51ab059430dfd4130f5bc6d97142585df5766eed0f59bd2b0f43d",
+      "size": 2574633,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.1-nemesis-package.zip.b64",
+      "version": "1.0.1",
+      "versionCode": 36
+    },
+    {
+      "changelog": "V1.0.1 VC08 audit fixes M1-M3",
+      "descriptor": "1.2",
+      "id": "com.nx4cleaner",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Cleaner",
+      "sha256": "f917a57cc98d7787d48b049d88d6274d920d64b1c5b613cfd13a82b72de390c5",
+      "size": 187385,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.1-nemesis-package.zip.b64",
+      "version": "1.0.1",
+      "versionCode": 8
+    },
+    {
+      "changelog": "V1.0.0 VC01 first real probe, descriptor 1.2",
+      "descriptor": "1.2",
+      "id": "com.nx4lab.probe",
+      "minNemesis": "1.17.4",
+      "name": "NX4 DATC Probe",
+      "sha256": "80486e8b7998a83a3d48fc8ddbe9d812311dabd65bd702f03ef7d2024d01955a",
+      "size": 29684,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4lab.probe-1.0.0-nemesis-package.zip.b64",
+      "version": "1.0.0",
+      "versionCode": 1
+    },
+    {
+      "changelog": "VC11 theme+trip survive NEMESIS update",
+      "descriptor": "1.2",
+      "id": "com.nx4lumen",
+      "minNemesis": "1.17.4",
+      "name": "NX4-Lumen",
+      "sha256": "98ecec21afec4f80fccf9e417af0e47c31721e606b0c8120562606d31380af1c",
+      "size": 82511,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4lumen-1.0.1-nemesis-package.zip.b64",
+      "version": "1.0.1",
+      "versionCode": 11
+    },
+    {
+      "changelog": "V1.0.1 version bump, updates over old",
+      "descriptor": "1.2",
+      "id": "com.nx4orbit",
+      "minNemesis": "1.17.4",
+      "name": "N-Orbit",
+      "sha256": "b138ab9e24b864ca31a3470b56a1466a4451219255e27970d2744a509601b3f3",
+      "size": 330068,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4orbit-1.0.1-nemesis-package.zip.b64",
+      "version": "1.0.1",
+      "versionCode": 7
+    },
+    {
+      "changelog": "vc10 settings backup survives update",
+      "descriptor": "1.2",
+      "id": "com.nx4twin",
+      "minNemesis": "1.17.4",
+      "name": "N-Twin",
+      "sha256": "c03b24794d45d3f04df9b5e60a6983f79bd3ee8d7fe76d99b265fef11d8117d7",
+      "size": 163003,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.0.2-nemesis-package.zip.b64",
+      "version": "1.0.2",
+      "versionCode": 10
+    },
+    {
+      "changelog": "vc82: BCM 12V, (P) lamp, D-target, MyDash2, LogsV9",
+      "descriptor": "1.2",
+      "id": "one.ndash",
+      "minNemesis": "1.17.4",
+      "name": "NDash",
+      "sha256": "055467cbb04d71161aff27baf665f985c3ff8092f45d99019d1312c90e8ab1b9",
+      "size": 837281,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/one.ndash-0.4.7-nemesis-package.zip.b64",
+      "version": "0.4.7",
+      "versionCode": 82
+    }
+  ],
+  "store": "NX4"
+}
