@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 14,
+  "catalogVersion": 15,
   "packages": [
     {
       "changelog": "V0.1.8 vc9 exit crash fix, no auto keyboard",
@@ -108,6 +108,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/one.ndash-0.4.7-nemesis-package.zip.b64",
       "version": "0.4.7",
       "versionCode": 82
+    },
+    {
+      "changelog": "GPL-3.0 trial, os NEEV23 USA - NX4 KOR unproven, parked",
+      "descriptor": "1.1",
+      "id": "org.egmp.bluetoothpan",
+      "minNemesis": "1.16",
+      "name": "Bluetooth PAN",
+      "sha256": "d500eb11783b81af28a4911698e123972ec91e09ef670c15d7771c7d4d1cd63a",
+      "size": 33583,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/bluetooth.pan-3.0.0.zip.b64",
+      "version": "3.0.0",
+      "versionCode": 300
     }
   ],
   "store": "NX4"
