@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 15,
+  "catalogVersion": 16,
   "packages": [
     {
       "changelog": "V0.1.8 vc9 exit crash fix, no auto keyboard",
@@ -110,7 +110,7 @@
       "versionCode": 82
     },
     {
-      "changelog": "GPL-3.0 trial, os NEEV23 USA - NX4 KOR unproven, parked",
+      "changelog": "GPL-3.0, os NEEV23 descriptor - car-tested, worked on NX4 KOR",
       "descriptor": "1.1",
       "id": "org.egmp.bluetoothpan",
       "minNemesis": "1.16",
