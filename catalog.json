@@ -1,5 +1,5 @@
 {
- "catalogVersion": 18,
+ "catalogVersion": 19,
  "packages": [
   {
    "changelog": "V0.1.16 vc17 direct install, no Wi-Fi button",
@@ -26,16 +26,16 @@
    "versionCode": 238
   },
   {
-   "changelog": "VC37 external settings survival",
+   "changelog": "VC38 central logs, guarded exit",
    "descriptor": "1.2",
    "id": "com.ntucson",
    "minNemesis": "1.17.4",
    "name": "N-TUCSON",
-   "sha256": "eaecd26005d7e6183c0a5a25e2594d94a50342a23b5c21445e64812b60332af7",
-   "size": 2578606,
-   "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.2-nemesis-package.zip.b64",
-   "version": "1.0.2",
-   "versionCode": 37
+   "sha256": "6b39cbfb23889a274a7c116fa658db311f5aebe55163e572eb92a345d0f65fb4",
+   "size": 2567967,
+   "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.3-nemesis-package.zip.b64",
+   "version": "1.0.3",
+   "versionCode": 38
   },
   {
    "changelog": "V1.0.3 VC10 Full Check in P read-only",
