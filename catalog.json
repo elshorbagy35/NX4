@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 28,
+  "catalogVersion": 29,
   "packages": [
     {
       "changelog": "V0.1.20 vc21 log upload fix",
@@ -38,16 +38,16 @@
       "versionCode": 38
     },
     {
-      "changelog": "V1.0.3 VC10 Full Check in P read-only",
+      "changelog": "V1.0.4 VC11 fingerprint journal scrub gates",
       "descriptor": "1.2",
       "id": "com.nx4cleaner",
       "minNemesis": "1.17.4",
       "name": "NX4 Cleaner",
-      "sha256": "8134fde3626ca5875b26e2b213ed392367cd4cada32c4e4cb32a33548ca80982",
-      "size": 194008,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.3-nemesis-package.zip.b64",
-      "version": "1.0.3",
-      "versionCode": 10
+      "sha256": "1c6903a4345eb2c9b9a5e1fc5eb0c4848aff7573906fe5a3b17070e03841f9e8",
+      "size": 200291,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.4-nemesis-package.zip.b64",
+      "version": "1.0.4",
+      "versionCode": 11
     },
     {
       "changelog": "V1.0.0 VC01 first real probe, descriptor 1.2",
