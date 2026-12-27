@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 29,
+  "catalogVersion": 30,
   "packages": [
     {
       "changelog": "V0.1.20 vc21 log upload fix",
@@ -168,6 +168,30 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.floatnav-1.2.1-nemesis-package.zip.b64",
       "version": "1.2.1",
       "versionCode": 10
+    },
+    {
+      "changelog": "vc22 styles A-F gear hold arbiter EXP",
+      "descriptor": "1.2",
+      "id": "com.nx4twin",
+      "minNemesis": "1.17.4",
+      "name": "N-Twin",
+      "sha256": "ff0de8e4e9bfcb36b248c21a9372bd6df6ace2f93ca777c4c1756918b9058c42",
+      "size": 275104,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.0.7-nemesis-package.zip.b64",
+      "version": "1.0.7",
+      "versionCode": 22
+    },
+    {
+      "changelog": "Lease v3 writer for N-Twin; stock 1.4.6 otherwise",
+      "descriptor": "1.3",
+      "id": "projection.turn-by-turn",
+      "minNemesis": "1.18.0",
+      "name": "Turn-by-Turn Lease v3",
+      "sha256": "6f5644aa3142395a832d9497fe00ecfa282cf6dc505dab4dfe5bc551f8a8fdff",
+      "size": 2349784,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/projection.turn-by-turn-1.4.6.zip.b64",
+      "version": "1.4.6",
+      "versionCode": 146
     }
   ],
   "store": "NX4"
