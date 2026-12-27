@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 30,
+  "catalogVersion": 31,
   "packages": [
     {
-      "changelog": "V0.1.20 vc21 log upload fix",
+      "changelog": "V0.1.21 vc22 smoother, log dedupe",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "NX4 Store",
-      "sha256": "2ed0c5c3d1706984cae660ec73b13a7e789d10585526883da55f9220e284a6fe",
-      "size": 84571,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.20-vc21-nemesis-package.zip.b64",
-      "version": "0.1.20",
-      "versionCode": 21
+      "sha256": "8bbd573f24d2ea9ede4a3c45049e9cc4ffc6052746cdd7ab187daa7331bf4c1c",
+      "size": 86859,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.21-vc22-nemesis-package.zip.b64",
+      "version": "0.1.21",
+      "versionCode": 22
     },
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
