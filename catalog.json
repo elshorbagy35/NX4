@@ -1,17 +1,17 @@
 {
- "catalogVersion": 23,
+ "catalogVersion": 24,
  "packages": [
   {
-   "changelog": "V0.1.17 vc18 auto-update, scroll, uninstall, install fix",
+   "changelog": "V0.1.18 vc19 faster taps, OPEN + detection fix",
    "descriptor": "1.2",
    "id": "com.nx4cloudstore",
    "minNemesis": "1.17.4",
    "name": "NX4 Store",
-   "sha256": "bf9d165d181a4f6ab01037d3cc8d6a9130c1bb75ee88a4bebcf05435d4928089",
-   "size": 79484,
-   "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.17-vc18-nemesis-package.zip.b64",
-   "version": "0.1.17",
-   "versionCode": 18
+   "sha256": "e247def87a79ecad3cb47b7c447ca5d3b97198adafe073fc3d1c0f99172e0a1b",
+   "size": 83265,
+   "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.18-vc19-nemesis-package.zip.b64",
+   "version": "0.1.18",
+   "versionCode": 19
   },
   {
    "changelog": "vc238 logging removed, NX4-Logs central",
