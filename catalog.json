@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 31,
+  "catalogVersion": 32,
   "packages": [
     {
       "changelog": "V0.1.21 vc22 smoother, log dedupe",
@@ -134,16 +134,16 @@
       "versionCode": 1
     },
     {
-      "changelog": "GPL-3.0 HeliBoard; 60% width EN/AR toggles; car untested",
+      "changelog": "GPL-3.0 HeliBoard; globe EN/AR fix; emulator PASS",
       "descriptor": "1.1",
       "id": "helium314.keyboard",
       "minNemesis": "1.17.4",
       "name": "HeliBoard",
-      "sha256": "d66c40f5e36da7ab37486f2052a9b83ff83f1f7fdd5c0a28bd5c0849d00429bd",
-      "size": 2957708,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.5-nemesis-package.zip.b64",
-      "version": "1.0.5",
-      "versionCode": 4301
+      "sha256": "cad5c21f63244e392568c855858e1546c99312a218919f188026b062bbffd463",
+      "size": 2917943,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.7-nemesis-package.zip.b64",
+      "version": "1.0.7",
+      "versionCode": 4303
     },
     {
       "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
