@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 27,
+  "catalogVersion": 28,
   "packages": [
     {
       "changelog": "V0.1.20 vc21 log upload fix",
@@ -156,6 +156,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/eqengine-0.9.0.zip.b64",
       "version": "0.9.0",
       "versionCode": 41
+    },
+    {
+      "changelog": "MIT FloatNav; settings survive update; car untested",
+      "descriptor": "1.1",
+      "id": "com.floatnav",
+      "minNemesis": "1.17.4",
+      "name": "FloatNav",
+      "sha256": "fbfc072e32b0ec1ac714e13794666dbdf20c73e9268f919249b9b4dc5fe49bd3",
+      "size": 39531,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.floatnav-1.2.1-nemesis-package.zip.b64",
+      "version": "1.2.1",
+      "versionCode": 10
     }
   ],
   "store": "NX4"
