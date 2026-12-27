@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 20,
+  "catalogVersion": 21,
   "packages": [
     {
       "changelog": "V0.1.16 vc17 direct install, no Wi-Fi button",
@@ -156,6 +156,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.5-nemesis-package.zip.b64",
       "version": "1.0.5",
       "versionCode": 4301
+    },
+    {
+      "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
+      "descriptor": "1.2",
+      "id": "eqengine",
+      "minNemesis": "1.17.4",
+      "name": "EQ Engine",
+      "sha256": "96ee7985d586b510d2d49144173963b33f168f0250629a171a98b5fb690feacb",
+      "size": 571776,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/eqengine-0.9.0.zip.b64",
+      "version": "0.9.0",
+      "versionCode": 41
     }
   ],
   "store": "NX4"
