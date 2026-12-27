@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 26,
+  "catalogVersion": 27,
   "packages": [
     {
-      "changelog": "V0.1.19 vc20 instant catalog refresh",
+      "changelog": "V0.1.20 vc21 log upload fix",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "NX4 Store",
-      "sha256": "4a90a49ca2d6ed9ee4e1dba6b1c84fa320292c11d199d5cb5ac88a1a9f4431f9",
-      "size": 83564,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.19-vc20-nemesis-package.zip.b64",
-      "version": "0.1.19",
-      "versionCode": 20
+      "sha256": "2ed0c5c3d1706984cae660ec73b13a7e789d10585526883da55f9220e284a6fe",
+      "size": 84571,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.20-vc21-nemesis-package.zip.b64",
+      "version": "0.1.20",
+      "versionCode": 21
     },
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -110,16 +110,16 @@
       "versionCode": 300
     },
     {
-      "changelog": "V1.0.1 VC02 QR pairing screen, secret not logged",
+      "changelog": "V1.0.2 VC03 Numen pairing fix",
       "descriptor": "1.2",
       "id": "com.nx4bodystatus",
       "minNemesis": "1.17.4",
       "name": "NX4 Body Status",
-      "sha256": "0c75cd7089f2d80082ae9f026c754229c6e86f64ac3a5bfe9f1cca36827fa638",
-      "size": 31686,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4bodystatus-1.0.1-nemesis-package.zip.b64",
-      "version": "1.0.1",
-      "versionCode": 2
+      "sha256": "5004466f1de6976682d1d05c5da46ddceac876b69d5d50cb87dc29b3915d210f",
+      "size": 32143,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4bodystatus-1.0.2-nemesis-package.zip.b64",
+      "version": "1.0.2",
+      "versionCode": 3
     },
     {
       "changelog": "Stays linked/Dog Mode; EV petrol unproven; auto-install",
