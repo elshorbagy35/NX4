@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 21,
+  "catalogVersion": 22,
   "packages": [
     {
       "changelog": "V0.1.16 vc17 direct install, no Wi-Fi button",
@@ -84,18 +84,6 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4orbit-1.0.3-nemesis-package.zip.b64",
       "version": "1.0.3",
       "versionCode": 9
-    },
-    {
-      "changelog": "vc10 settings backup survives update",
-      "descriptor": "1.2",
-      "id": "com.nx4twin",
-      "minNemesis": "1.17.4",
-      "name": "N-Twin",
-      "sha256": "c03b24794d45d3f04df9b5e60a6983f79bd3ee8d7fe76d99b265fef11d8117d7",
-      "size": 163003,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.0.2-nemesis-package.zip.b64",
-      "version": "1.0.2",
-      "versionCode": 10
     },
     {
       "changelog": "vc85: NX4 port renumber 0.4.12, DCT only",
