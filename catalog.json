@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 42,
+  "catalogVersion": 43,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
