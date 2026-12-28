@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 56,
+  "catalogVersion": 57,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -218,16 +218,16 @@
       "versionCode": 4
     },
     {
-      "changelog": "V1.2.0 VC08 all signals registry doors debug",
+      "changelog": "V1.3.1 VC10 reverse G steering probe",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "1237d84af6f6e315cbfc68de44e9539dd5a2edba0dd52f757a4faadca226e89e",
-      "size": 46035,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.2.0-nemesis-package.zip.b64",
-      "version": "1.2.0",
-      "versionCode": 8
+      "sha256": "f2c677c3866d022291f238ac223a0ade3ed33191c59c70a1d8966184181c96d7",
+      "size": 51358,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.3.1-nemesis-package.zip.b64",
+      "version": "1.3.1",
+      "versionCode": 10
     }
   ],
   "store": "NX4"
