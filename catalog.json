@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 53,
+  "catalogVersion": 54,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -218,16 +218,16 @@
       "versionCode": 4
     },
     {
-      "changelog": "V1.0.4 VC05 ATAR fix ISO-TP gear parse",
+      "changelog": "V1.1.0 VC06 redesign expanded signals AC",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "f6949ecaf284fe933db356d5156b3e97f22cd9f09008c514cab79106d4ab0f74",
-      "size": 35427,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.0.4-nemesis-package.zip.b64",
-      "version": "1.0.4",
-      "versionCode": 5
+      "sha256": "2ee555f6f2f79d0c78b07beb3235392ae8fc6f65a4e0ea2aabf038df055a1b09",
+      "size": 38566,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.1.0-nemesis-package.zip.b64",
+      "version": "1.1.0",
+      "versionCode": 6
     }
   ],
   "store": "NX4"
