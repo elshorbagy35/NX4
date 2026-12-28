@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 43,
+  "catalogVersion": 44,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -194,16 +194,16 @@
       "versionCode": 146
     },
     {
-      "changelog": "0.1.8 vc27 wired-safe hotspot + wireless diag logs",
+      "changelog": "0.1.9 vc28 scan/heartbeat/CarPlay-AP guard fixes",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "b5fd4aef1701524a00979c3152fadc1b742ff847913f97a480657b8b04ed2618",
-      "size": 62886,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.8-nemesis-package.zip.b64",
-      "version": "0.1.8",
-      "versionCode": 27
+      "sha256": "dda3bf6db807386a68c58bd643f362b0075ad2e4b5d97498e98daefab63f89ed",
+      "size": 63118,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.9-nemesis-package.zip.b64",
+      "version": "0.1.9",
+      "versionCode": 28
     },
     {
       "changelog": "V0.2.0 vc4 standalone weather, no ccNC needed",
