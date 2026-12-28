@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 38,
+  "catalogVersion": 39,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -204,6 +204,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.3-nemesis-package.zip.b64",
       "version": "0.1.3",
       "versionCode": 22
+    },
+    {
+      "changelog": "V0.2.0 vc4 standalone weather, no ccNC needed",
+      "descriptor": "1.2",
+      "id": "dev.nx4.weatherbridge",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Weather",
+      "sha256": "cb1d187ce0f09482ce0539bfb3f54bce4d2cf87b0e13c11d652ed2531bb41086",
+      "size": 28940,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/dev.nx4.weatherbridge-0.2.0-nemesis-package.zip.b64",
+      "version": "0.2.0",
+      "versionCode": 4
     }
   ],
   "store": "NX4"
