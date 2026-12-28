@@ -1,18 +1,6 @@
 {
-  "catalogVersion": 62,
+  "catalogVersion": 63,
   "packages": [
-    {
-      "changelog": "V0.1.22 vc23 update detection fix",
-      "descriptor": "1.2",
-      "id": "com.nx4cloudstore",
-      "minNemesis": "1.17.4",
-      "name": "NX4 Store",
-      "sha256": "448d18e0fdbe7db6dbbf834b0ae4a685b83b8e36e30ea3d8edccfe1019e3b3ec",
-      "size": 86849,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.22-vc23-nemesis-package.zip.b64",
-      "version": "0.1.22",
-      "versionCode": 23
-    },
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
       "descriptor": "1.2",
@@ -24,6 +12,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.elshorbagy.nperformance-2.0.4-nemesis-package.zip.b64",
       "version": "2.0.4",
       "versionCode": 238
+    },
+    {
+      "changelog": "MIT FloatNav; settings survive update; car untested",
+      "descriptor": "1.1",
+      "id": "com.floatnav",
+      "minNemesis": "1.17.4",
+      "name": "FloatNav",
+      "sha256": "194a35056c8ce4d33e0bc10fc66d370270377146e38831dd661690bde072c968",
+      "size": 52611,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.floatnav-1.2.1-nemesis-package.zip.b64",
+      "version": "1.2.1",
+      "versionCode": 10
     },
     {
       "changelog": "VC38 central logs, guarded exit",
@@ -38,6 +38,30 @@
       "versionCode": 38
     },
     {
+      "changelog": "0.2.3 vc32 audit wireless auto fixes",
+      "descriptor": "1.2",
+      "id": "com.nx4.cptunnel",
+      "minNemesis": "1.17.4",
+      "name": "CP-Tunnel",
+      "sha256": "5e4c954aed1a041eff7359867845612d395ceea3ab3858c5b082e1493d6ccae0",
+      "size": 69394,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.3-nemesis-package.zip.b64",
+      "version": "0.2.3",
+      "versionCode": 32
+    },
+    {
+      "changelog": "V1.0.2 VC03 Numen pairing fix",
+      "descriptor": "1.2",
+      "id": "com.nx4bodystatus",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Body Status",
+      "sha256": "5004466f1de6976682d1d05c5da46ddceac876b69d5d50cb87dc29b3915d210f",
+      "size": 32143,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4bodystatus-1.0.2-nemesis-package.zip.b64",
+      "version": "1.0.2",
+      "versionCode": 3
+    },
+    {
       "changelog": "V1.0.4 VC11 fingerprint journal scrub gates",
       "descriptor": "1.2",
       "id": "com.nx4cleaner",
@@ -48,6 +72,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.4-nemesis-package.zip.b64",
       "version": "1.0.4",
       "versionCode": 11
+    },
+    {
+      "changelog": "V0.1.22 vc23 update detection fix",
+      "descriptor": "1.2",
+      "id": "com.nx4cloudstore",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Store",
+      "sha256": "448d18e0fdbe7db6dbbf834b0ae4a685b83b8e36e30ea3d8edccfe1019e3b3ec",
+      "size": 86849,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.22-vc23-nemesis-package.zip.b64",
+      "version": "0.1.22",
+      "versionCode": 23
     },
     {
       "changelog": "V1.0.0 VC01 first real probe, descriptor 1.2",
@@ -74,6 +110,18 @@
       "versionCode": 12
     },
     {
+      "changelog": "V1.5.2 VC14 CONNECT picker bonded+found refresh",
+      "descriptor": "1.2",
+      "id": "com.nx4obd.probe",
+      "minNemesis": "1.17.4",
+      "name": "NX4 OBD Probe",
+      "sha256": "0efbea323f7dd0a6f4769824721748cebafa0de932c27efa1997eeeca2e3a034",
+      "size": 61087,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.2-nemesis-package.zip.b64",
+      "version": "1.5.2",
+      "versionCode": 14
+    },
+    {
       "changelog": "V1.0.3 no demo, Settings EXIT, exit fix",
       "descriptor": "1.2",
       "id": "com.nx4orbit",
@@ -84,6 +132,66 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4orbit-1.0.3-nemesis-package.zip.b64",
       "version": "1.0.3",
       "versionCode": 9
+    },
+    {
+      "changelog": "vc26 OBD3 wear SOC torque page",
+      "descriptor": "1.2",
+      "id": "com.nx4twin",
+      "minNemesis": "1.17.4",
+      "name": "N-OBD",
+      "sha256": "7640a1a636bbb0c6a28abad726f65bea93d230bbf50399b7aeed3e8a520e962c",
+      "size": 280579,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.2.0-nemesis-package.zip.b64",
+      "version": "1.2.0",
+      "versionCode": 26
+    },
+    {
+      "changelog": "V0.2.0 vc4 standalone weather, no ccNC needed",
+      "descriptor": "1.2",
+      "id": "dev.nx4.weatherbridge",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Weather",
+      "sha256": "cb1d187ce0f09482ce0539bfb3f54bce4d2cf87b0e13c11d652ed2531bb41086",
+      "size": 28940,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/dev.nx4.weatherbridge-0.2.0-nemesis-package.zip.b64",
+      "version": "0.2.0",
+      "versionCode": 4
+    },
+    {
+      "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
+      "descriptor": "1.2",
+      "id": "eqengine",
+      "minNemesis": "1.17.4",
+      "name": "EQ Engine",
+      "sha256": "96ee7985d586b510d2d49144173963b33f168f0250629a171a98b5fb690feacb",
+      "size": 571776,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/eqengine-0.9.0.zip.b64",
+      "version": "0.9.0",
+      "versionCode": 41
+    },
+    {
+      "changelog": "GPL-3.0 HeliBoard; globe EN/AR fix; emulator PASS",
+      "descriptor": "1.1",
+      "id": "helium314.keyboard",
+      "minNemesis": "1.17.4",
+      "name": "HeliBoard",
+      "sha256": "78fc2207eade90bf4fc804fadd754a14b9247ceb540b024c7e0ac8ee799e8776",
+      "size": 2926666,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.7-nemesis-package.zip.b64",
+      "version": "1.0.7",
+      "versionCode": 4303
+    },
+    {
+      "changelog": "Stays linked/Dog Mode; EV petrol unproven; auto-install",
+      "descriptor": "1.3",
+      "id": "numen.link",
+      "minNemesis": "1.18.0",
+      "name": "Numen",
+      "sha256": "ad08b11a9e6f57058c08e34f4ada9b03206a4a7eabbc0298d5a914f3e158db0b",
+      "size": 5788073,
+      "url": "https://portal.xwtk.cloud/nemesis/v1/store/download/numen.link/1.9.1",
+      "version": "1.9.1",
+      "versionCode": 1
     },
     {
       "changelog": "vc85: NX4 port renumber 0.4.12, DCT only",
@@ -110,78 +218,6 @@
       "versionCode": 300
     },
     {
-      "changelog": "V1.0.2 VC03 Numen pairing fix",
-      "descriptor": "1.2",
-      "id": "com.nx4bodystatus",
-      "minNemesis": "1.17.4",
-      "name": "NX4 Body Status",
-      "sha256": "5004466f1de6976682d1d05c5da46ddceac876b69d5d50cb87dc29b3915d210f",
-      "size": 32143,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4bodystatus-1.0.2-nemesis-package.zip.b64",
-      "version": "1.0.2",
-      "versionCode": 3
-    },
-    {
-      "changelog": "Stays linked/Dog Mode; EV petrol unproven; auto-install",
-      "descriptor": "1.3",
-      "id": "numen.link",
-      "minNemesis": "1.18.0",
-      "name": "Numen",
-      "sha256": "ad08b11a9e6f57058c08e34f4ada9b03206a4a7eabbc0298d5a914f3e158db0b",
-      "size": 5788073,
-      "url": "https://portal.xwtk.cloud/nemesis/v1/store/download/numen.link/1.9.1",
-      "version": "1.9.1",
-      "versionCode": 1
-    },
-    {
-      "changelog": "GPL-3.0 HeliBoard; globe EN/AR fix; emulator PASS",
-      "descriptor": "1.1",
-      "id": "helium314.keyboard",
-      "minNemesis": "1.17.4",
-      "name": "HeliBoard",
-      "sha256": "78fc2207eade90bf4fc804fadd754a14b9247ceb540b024c7e0ac8ee799e8776",
-      "size": 2926666,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.7-nemesis-package.zip.b64",
-      "version": "1.0.7",
-      "versionCode": 4303
-    },
-    {
-      "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
-      "descriptor": "1.2",
-      "id": "eqengine",
-      "minNemesis": "1.17.4",
-      "name": "EQ Engine",
-      "sha256": "96ee7985d586b510d2d49144173963b33f168f0250629a171a98b5fb690feacb",
-      "size": 571776,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/eqengine-0.9.0.zip.b64",
-      "version": "0.9.0",
-      "versionCode": 41
-    },
-    {
-      "changelog": "MIT FloatNav; settings survive update; car untested",
-      "descriptor": "1.1",
-      "id": "com.floatnav",
-      "minNemesis": "1.17.4",
-      "name": "FloatNav",
-      "sha256": "194a35056c8ce4d33e0bc10fc66d370270377146e38831dd661690bde072c968",
-      "size": 52611,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.floatnav-1.2.1-nemesis-package.zip.b64",
-      "version": "1.2.1",
-      "versionCode": 10
-    },
-    {
-      "changelog": "vc26 OBD3 wear SOC torque page",
-      "descriptor": "1.2",
-      "id": "com.nx4twin",
-      "minNemesis": "1.17.4",
-      "name": "N-OBD",
-      "sha256": "7640a1a636bbb0c6a28abad726f65bea93d230bbf50399b7aeed3e8a520e962c",
-      "size": 280579,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.2.0-nemesis-package.zip.b64",
-      "version": "1.2.0",
-      "versionCode": 26
-    },
-    {
       "changelog": "Lease v3 writer for N-Twin; stock 1.4.6 otherwise",
       "descriptor": "1.3",
       "id": "projection.turn-by-turn",
@@ -192,42 +228,6 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/projection.turn-by-turn-1.4.6.zip.b64",
       "version": "1.4.6",
       "versionCode": 146
-    },
-    {
-      "changelog": "0.2.3 vc32 audit wireless auto fixes",
-      "descriptor": "1.2",
-      "id": "com.nx4.cptunnel",
-      "minNemesis": "1.17.4",
-      "name": "CP-Tunnel",
-      "sha256": "5e4c954aed1a041eff7359867845612d395ceea3ab3858c5b082e1493d6ccae0",
-      "size": 69394,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.3-nemesis-package.zip.b64",
-      "version": "0.2.3",
-      "versionCode": 32
-    },
-    {
-      "changelog": "V0.2.0 vc4 standalone weather, no ccNC needed",
-      "descriptor": "1.2",
-      "id": "dev.nx4.weatherbridge",
-      "minNemesis": "1.17.4",
-      "name": "NX4 Weather",
-      "sha256": "cb1d187ce0f09482ce0539bfb3f54bce4d2cf87b0e13c11d652ed2531bb41086",
-      "size": 28940,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/dev.nx4.weatherbridge-0.2.0-nemesis-package.zip.b64",
-      "version": "0.2.0",
-      "versionCode": 4
-    },
-    {
-      "changelog": "V1.5.0 VC12 collect all SOC SOF wear HVAC EPS",
-      "descriptor": "1.2",
-      "id": "com.nx4obd.probe",
-      "minNemesis": "1.17.4",
-      "name": "NX4 OBD Probe",
-      "sha256": "c8a9b9735c97e85468302a48c14fd300706e926bfddb8430bc8806952ad4ee3b",
-      "size": 58053,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.0-nemesis-package.zip.b64",
-      "version": "1.5.0",
-      "versionCode": 12
     }
   ],
   "store": "NX4"
