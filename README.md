@@ -8,4 +8,5 @@ Signed catalog for NX4 Store (Hyundai Tucson Gen5W).
 - `packages/*.zip.b64`: inner NEMESIS packages, base64-encoded so they can
   be published as text. The app decodes and verifies size + SHA-256.
 - No secrets, tokens, logs, or private keys in this repo.
-- Wi-Fi in the Store starts OFF so CarPlay can work; tap ON to check.
+- The Store uses any available internet automatically (Bluetooth PAN or
+  connected Wi-Fi); there is no Wi-Fi button or prompt.
