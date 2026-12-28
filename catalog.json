@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 36,
+  "catalogVersion": 37,
   "packages": [
     {
-      "changelog": "V0.1.21 vc22 smoother, log dedupe",
+      "changelog": "V0.1.22 vc23 update detection fix",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "NX4 Store",
-      "sha256": "8bbd573f24d2ea9ede4a3c45049e9cc4ffc6052746cdd7ab187daa7331bf4c1c",
-      "size": 86859,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.21-vc22-nemesis-package.zip.b64",
-      "version": "0.1.21",
-      "versionCode": 22
+      "sha256": "448d18e0fdbe7db6dbbf834b0ae4a685b83b8e36e30ea3d8edccfe1019e3b3ec",
+      "size": 86849,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.22-vc23-nemesis-package.zip.b64",
+      "version": "0.1.22",
+      "versionCode": 23
     },
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -103,8 +103,8 @@
       "id": "org.egmp.bluetoothpan",
       "minNemesis": "1.16",
       "name": "Bluetooth PAN",
-      "sha256": "d500eb11783b81af28a4911698e123972ec91e09ef670c15d7771c7d4d1cd63a",
-      "size": 33583,
+      "sha256": "32f499b357faf4a9df5c86f1c799afdac7bceec029561e420f870dd976b7aeb9",
+      "size": 76506,
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/bluetooth.pan-3.0.0.zip.b64",
       "version": "3.0.0",
       "versionCode": 300
@@ -139,8 +139,8 @@
       "id": "helium314.keyboard",
       "minNemesis": "1.17.4",
       "name": "HeliBoard",
-      "sha256": "cad5c21f63244e392568c855858e1546c99312a218919f188026b062bbffd463",
-      "size": 2917943,
+      "sha256": "78fc2207eade90bf4fc804fadd754a14b9247ceb540b024c7e0ac8ee799e8776",
+      "size": 2926666,
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.7-nemesis-package.zip.b64",
       "version": "1.0.7",
       "versionCode": 4303
@@ -163,8 +163,8 @@
       "id": "com.floatnav",
       "minNemesis": "1.17.4",
       "name": "FloatNav",
-      "sha256": "fbfc072e32b0ec1ac714e13794666dbdf20c73e9268f919249b9b4dc5fe49bd3",
-      "size": 39531,
+      "sha256": "194a35056c8ce4d33e0bc10fc66d370270377146e38831dd661690bde072c968",
+      "size": 52611,
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.floatnav-1.2.1-nemesis-package.zip.b64",
       "version": "1.2.1",
       "versionCode": 10
