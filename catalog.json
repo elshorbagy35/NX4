@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 33,
+  "catalogVersion": 34,
   "packages": [
     {
       "changelog": "V0.1.21 vc22 smoother, log dedupe",
@@ -194,16 +194,16 @@
       "versionCode": 146
     },
     {
-      "changelog": "0.1.0 vc18 rename CP-Tunnel, Karing 4067",
+      "changelog": "0.1.1 vc20 Wi-Fi AUTO, peer scan, UI scale",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "e22fa635e4d4322286ef04930a0d5d95ef1165608274df827a2b595eb7d5b298",
-      "size": 29294,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.0-nemesis-package.zip.b64",
-      "version": "0.1.0",
-      "versionCode": 18
+      "sha256": "062eb272a2e4785ff8a1bc3839fd5ebf73a8c1022619fc4f2db9f591ff7c2e1f",
+      "size": 41290,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.1-nemesis-package.zip.b64",
+      "version": "0.1.1",
+      "versionCode": 20
     }
   ],
   "store": "NX4"
