@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 60,
+  "catalogVersion": 61,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -194,16 +194,16 @@
       "versionCode": 146
     },
     {
-      "changelog": "0.2.2 vc31 wireless Clash Mi first auto",
+      "changelog": "0.2.3 vc32 audit wireless auto fixes",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "01f0fc3ae205c880a19ec1f9f7f7cddc185dc7ac551e2be6dd3776db515d4b42",
-      "size": 69059,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.2-nemesis-package.zip.b64",
-      "version": "0.2.2",
-      "versionCode": 31
+      "sha256": "5e4c954aed1a041eff7359867845612d395ceea3ab3858c5b082e1493d6ccae0",
+      "size": 69394,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.3-nemesis-package.zip.b64",
+      "version": "0.2.3",
+      "versionCode": 32
     },
     {
       "changelog": "V0.2.0 vc4 standalone weather, no ccNC needed",
