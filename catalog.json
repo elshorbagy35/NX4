@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 59,
+  "catalogVersion": 60,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -194,16 +194,16 @@
       "versionCode": 146
     },
     {
-      "changelog": "0.2.1 vc30 cable probe v2 DHCP/iface variants",
+      "changelog": "0.2.2 vc31 wireless Clash Mi first auto",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "8c5f87a440fa3d931cec6a30142875d247b848f11be9dc75426502d3f8f0b804",
-      "size": 68277,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.1-nemesis-package.zip.b64",
-      "version": "0.2.1",
-      "versionCode": 30
+      "sha256": "01f0fc3ae205c880a19ec1f9f7f7cddc185dc7ac551e2be6dd3776db515d4b42",
+      "size": 69059,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.2-nemesis-package.zip.b64",
+      "version": "0.2.2",
+      "versionCode": 31
     },
     {
       "changelog": "V0.2.0 vc4 standalone weather, no ccNC needed",
