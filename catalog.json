@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 37,
+  "catalogVersion": 38,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -194,16 +194,16 @@
       "versionCode": 146
     },
     {
-      "changelog": "0.1.2 vc21 compact UI fits car, buttons visible",
+      "changelog": "0.1.3 vc22 diag, CarPlay subnet excluded",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "71e82230c04072a9bd221b9d1cbe1e425bd34065c6a981011b77b831def6842b",
-      "size": 41380,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.2-nemesis-package.zip.b64",
-      "version": "0.1.2",
-      "versionCode": 21
+      "sha256": "1a04a0079ebe6d340f16f2433b607e684db5f8b759e08410904ffb8761581a17",
+      "size": 43228,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.3-nemesis-package.zip.b64",
+      "version": "0.1.3",
+      "versionCode": 22
     }
   ],
   "store": "NX4"
