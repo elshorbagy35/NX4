@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 40,
+  "catalogVersion": 41,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -194,16 +194,16 @@
       "versionCode": 146
     },
     {
-      "changelog": "0.1.4 vc23 auth/diag codes, TCP hardening",
+      "changelog": "0.1.5 vc24 collect logs + auto-upload queue",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "dd196128af9d6741d24e3db95eba19ebe32e9193e5aede7a5c7af014f8049c1a",
-      "size": 46111,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.4-nemesis-package.zip.b64",
-      "version": "0.1.4",
-      "versionCode": 23
+      "sha256": "b5d6cc61bb8cecc0721b468799088eb9845f51ab652b70ab0bb5d0ea5d30f5b9",
+      "size": 54254,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.5-nemesis-package.zip.b64",
+      "version": "0.1.5",
+      "versionCode": 24
     },
     {
       "changelog": "V0.2.0 vc4 standalone weather, no ccNC needed",
