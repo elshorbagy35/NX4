@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 44,
+  "catalogVersion": 45,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -216,6 +216,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/dev.nx4.weatherbridge-0.2.0-nemesis-package.zip.b64",
       "version": "0.2.0",
       "versionCode": 4
+    },
+    {
+      "changelog": "V1.0.0 VC01 auto read-only OBD probe",
+      "descriptor": "1.2",
+      "id": "com.nx4obd.probe",
+      "minNemesis": "1.17.4",
+      "name": "NX4 OBD Probe",
+      "sha256": "4506aafce0400b6ec2302914c2d15a5390489a4e06bfdef35e2231fa110d17d4",
+      "size": 26875,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.0.0-nemesis-package.zip.b64",
+      "version": "1.0.0",
+      "versionCode": 1
     }
   ],
   "store": "NX4"
