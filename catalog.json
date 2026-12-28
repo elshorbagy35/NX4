@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 34,
+  "catalogVersion": 35,
   "packages": [
     {
       "changelog": "V0.1.21 vc22 smoother, log dedupe",
