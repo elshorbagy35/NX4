@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 32,
+  "catalogVersion": 33,
   "packages": [
     {
       "changelog": "V0.1.21 vc22 smoother, log dedupe",
@@ -192,6 +192,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/projection.turn-by-turn-1.4.6.zip.b64",
       "version": "1.4.6",
       "versionCode": 146
+    },
+    {
+      "changelog": "0.1.0 vc18 rename CP-Tunnel, Karing 4067",
+      "descriptor": "1.2",
+      "id": "com.nx4.cptunnel",
+      "minNemesis": "1.17.4",
+      "name": "CP-Tunnel",
+      "sha256": "e22fa635e4d4322286ef04930a0d5d95ef1165608274df827a2b595eb7d5b298",
+      "size": 29294,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.0-nemesis-package.zip.b64",
+      "version": "0.1.0",
+      "versionCode": 18
     }
   ],
   "store": "NX4"
