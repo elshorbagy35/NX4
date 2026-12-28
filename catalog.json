@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 66,
+  "catalogVersion": 67,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -191,6 +191,18 @@
       "size": 5788073,
       "url": "https://portal.xwtk.cloud/nemesis/v1/store/download/numen.link/1.9.1",
       "version": "1.9.1",
+      "versionCode": 1
+    },
+    {
+      "changelog": "V1.0.0 VC1 first OBD-Dash build",
+      "descriptor": "1.2",
+      "id": "nx4.obddash",
+      "minNemesis": "1.17.4",
+      "name": "NX4 OBD-Dash",
+      "sha256": "0480b4f6f740b19967e60009d4a19bf9c244e95d6a9b353f3430d5b1b8584730",
+      "size": 58772,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.obddash-1.0.0-nemesis-package.zip.b64",
+      "version": "1.0.0",
       "versionCode": 1
     },
     {
