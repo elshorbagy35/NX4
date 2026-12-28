@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 51,
+  "catalogVersion": 52,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -218,16 +218,16 @@
       "versionCode": 4
     },
     {
-      "changelog": "V1.0.1 VC02 in-app scan pair connect",
+      "changelog": "V1.0.2 VC03 disconnect fix dark theme",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "14af94a7abbf21236e9820777a5bdd868aa0b2082151f7e1882f1b95eaf9db75",
-      "size": 29256,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.0.1-nemesis-package.zip.b64",
-      "version": "1.0.1",
-      "versionCode": 2
+      "sha256": "8f2c4f5027efba0c121aecf1cb2f1e2c46d332c50b02c7ff37f5fe6ac9b38ede",
+      "size": 30562,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.0.2-nemesis-package.zip.b64",
+      "version": "1.0.2",
+      "versionCode": 3
     }
   ],
   "store": "NX4"
