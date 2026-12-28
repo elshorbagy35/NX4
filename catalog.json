@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 39,
+  "catalogVersion": 40,
   "packages": [
     {
       "changelog": "V0.1.22 vc23 update detection fix",
@@ -194,16 +194,16 @@
       "versionCode": 146
     },
     {
-      "changelog": "0.1.3 vc22 diag, CarPlay subnet excluded",
+      "changelog": "0.1.4 vc23 auth/diag codes, TCP hardening",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "1a04a0079ebe6d340f16f2433b607e684db5f8b759e08410904ffb8761581a17",
-      "size": 43228,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.3-nemesis-package.zip.b64",
-      "version": "0.1.3",
-      "versionCode": 22
+      "sha256": "dd196128af9d6741d24e3db95eba19ebe32e9193e5aede7a5c7af014f8049c1a",
+      "size": 46111,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.1.4-nemesis-package.zip.b64",
+      "version": "0.1.4",
+      "versionCode": 23
     },
     {
       "changelog": "V0.2.0 vc4 standalone weather, no ccNC needed",
