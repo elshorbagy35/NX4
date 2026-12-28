@@ -170,16 +170,16 @@
       "versionCode": 10
     },
     {
-      "changelog": "vc22 styles A-F gear hold arbiter EXP",
+      "changelog": "vc26 OBD3 wear SOC torque page",
       "descriptor": "1.2",
       "id": "com.nx4twin",
       "minNemesis": "1.17.4",
-      "name": "N-Twin",
-      "sha256": "ff0de8e4e9bfcb36b248c21a9372bd6df6ace2f93ca777c4c1756918b9058c42",
-      "size": 275104,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.0.7-nemesis-package.zip.b64",
-      "version": "1.0.7",
-      "versionCode": 22
+      "name": "N-OBD",
+      "sha256": "7640a1a636bbb0c6a28abad726f65bea93d230bbf50399b7aeed3e8a520e962c",
+      "size": 280579,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.2.0-nemesis-package.zip.b64",
+      "version": "1.2.0",
+      "versionCode": 26
     },
     {
       "changelog": "Lease v3 writer for N-Twin; stock 1.4.6 otherwise",
@@ -218,16 +218,16 @@
       "versionCode": 4
     },
     {
-      "changelog": "V1.4.0 VC11 boost wastegate misfire torque injector cluster sweep",
+      "changelog": "V1.3.1 VC10 reverse G steering probe",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "ebac0469db9da103b62ffc42405f051f25a3795ba2d05f38a6ef3fa1998b28f1",
-      "size": 54980,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.4.0-nemesis-package.zip.b64",
-      "version": "1.4.0",
-      "versionCode": 11
+      "sha256": "f2c677c3866d022291f238ac223a0ade3ed33191c59c70a1d8966184181c96d7",
+      "size": 51358,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.3.1-nemesis-package.zip.b64",
+      "version": "1.3.1",
+      "versionCode": 10
     }
   ],
   "store": "NX4"
