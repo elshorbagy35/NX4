@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 104,
+  "catalogVersion": 105,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -74,16 +74,16 @@
       "versionCode": 13
     },
     {
-      "changelog": "V0.1.28 vc29 Logs stay, upload progress, faster taps/load",
+      "changelog": "V0.1.29 vc30 log/catalog fixes, crash scan, upload queue",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "NX4 Store",
-      "sha256": "730b2fcf9ac1e96d80a45b0efcac7d7e2a052cd24a344b5c7338647a1d252945",
-      "size": 91812,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.28-vc29-nemesis-package.zip.b64",
-      "version": "0.1.28",
-      "versionCode": 29
+      "sha256": "9f830a2b4c52b7f2f1335ece5c10da42626689f18fd155db333b3196ce506cc0",
+      "size": 92445,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.29-vc30-nemesis-package.zip.b64",
+      "version": "0.1.29",
+      "versionCode": 30
     },
     {
       "changelog": "V1.5.20 VC32 manual connect, no auto-close, FC payload calibration",
