@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 91,
+  "catalogVersion": 92,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -252,6 +252,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/projection.turn-by-turn-1.4.6.zip.b64",
       "version": "1.4.6",
       "versionCode": 146
+    },
+    {
+      "changelog": "1.15.13 proven NX4 OBD routes, creator design",
+      "descriptor": "1.2",
+      "id": "com.nx4.litedash",
+      "minNemesis": "1.17.4",
+      "name": "LiteDash",
+      "sha256": "de603f255024716c9f755c93680b6bbe794cd1ad92ab02608219338bc8638219",
+      "size": 44097,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.litedash-1.15.13-nemesis-package.zip.b64",
+      "version": "1.15.13",
+      "versionCode": 11501102
     }
   ]
 }
