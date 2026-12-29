@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 69,
+  "catalogVersion": 70,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -38,16 +38,16 @@
       "versionCode": 38
     },
     {
-      "changelog": "0.2.3 vc32 audit wireless auto fixes",
+      "changelog": "0.2.4 vc33 egress-proof scan-budget fixes",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "5e4c954aed1a041eff7359867845612d395ceea3ab3858c5b082e1493d6ccae0",
-      "size": 69394,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.3-nemesis-package.zip.b64",
-      "version": "0.2.3",
-      "versionCode": 32
+      "sha256": "0e443a81e2b3ae957116f5f5122d604ac1d2bf1b998aa1513485557a98812724",
+      "size": 72238,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.4-nemesis-package.zip.b64",
+      "version": "0.2.4",
+      "versionCode": 33
     },
     {
       "changelog": "V1.0.2 VC03 Numen pairing fix",
