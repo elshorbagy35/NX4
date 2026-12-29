@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 93,
+  "catalogVersion": 94,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -50,6 +50,18 @@
       "versionCode": 37
     },
     {
+      "changelog": "1.15.13 proven NX4 OBD routes, creator design",
+      "descriptor": "1.2",
+      "id": "com.nx4.litedash",
+      "minNemesis": "1.17.4",
+      "name": "LiteDash",
+      "sha256": "de603f255024716c9f755c93680b6bbe794cd1ad92ab02608219338bc8638219",
+      "size": 44097,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.litedash-1.15.13-nemesis-package.zip.b64",
+      "version": "1.15.13",
+      "versionCode": 11501102
+    },
+    {
       "changelog": "V1.0.2 VC03 Numen pairing fix",
       "descriptor": "1.2",
       "id": "com.nx4bodystatus",
@@ -60,6 +72,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4bodystatus-1.0.2-nemesis-package.zip.b64",
       "version": "1.0.2",
       "versionCode": 3
+    },
+    {
+      "changelog": "V1.0.1 VC2 proven NX4 routes",
+      "descriptor": "1.2",
+      "id": "com.nx4cartoon.obd",
+      "minNemesis": "1.17.4",
+      "name": "NX4 CarToon OBD",
+      "sha256": "99a2189a607a68c1c15f85704af3c81a1c8a0ba39bb4e9e9d27b2cb66bff8f41",
+      "size": 58891,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cartoon.obd-1.0.1-nemesis-package.zip.b64",
+      "version": "1.0.1",
+      "versionCode": 2
     },
     {
       "changelog": "V1.0.6 VC13 flat latest reports export proof",
@@ -252,18 +276,6 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/projection.turn-by-turn-1.4.6.zip.b64",
       "version": "1.4.6",
       "versionCode": 146
-    },
-    {
-      "changelog": "1.15.13 proven NX4 OBD routes, creator design",
-      "descriptor": "1.2",
-      "id": "com.nx4.litedash",
-      "minNemesis": "1.17.4",
-      "name": "LiteDash",
-      "sha256": "de603f255024716c9f755c93680b6bbe794cd1ad92ab02608219338bc8638219",
-      "size": 44097,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.litedash-1.15.13-nemesis-package.zip.b64",
-      "version": "1.15.13",
-      "versionCode": 11501102
     }
   ]
 }
