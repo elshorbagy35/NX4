@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 110,
+  "catalogVersion": 111,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -168,6 +168,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/bluetooth.pan-3.0.0.zip.b64",
       "version": "3.0.0",
       "versionCode": 300
+    },
+    {
+      "changelog": "0.2.9 vc38 scan 7892/7893",
+      "descriptor": "1.2",
+      "id": "com.nx4.cptunnel",
+      "minNemesis": "1.17.4",
+      "name": "CP-Tunnel",
+      "sha256": "ea03b037e3283e6e5c43b233647cd95ab143922d1d6da6191410c97387cafdae",
+      "size": 77574,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.9-nemesis-package.zip.b64",
+      "version": "0.2.9",
+      "versionCode": 38
     }
   ]
 }
