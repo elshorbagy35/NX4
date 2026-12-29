@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 83,
+  "catalogVersion": 84,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -110,16 +110,16 @@
       "versionCode": 12
     },
     {
-      "changelog": "V1.5.12 VC24 full sweep + disconnect fix",
+      "changelog": "V1.5.13 VC25 coolant cabin progress",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "da7f976a6012d26f8e2dc864ba9408b13748077dae203e3202c44a8e339134e6",
-      "size": 71041,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.12-nemesis-package.zip.b64",
-      "version": "1.5.12",
-      "versionCode": 24
+      "sha256": "85b4cdd54aaeca1e5da662e442227b99b141409dbbb9f47d699e1babd039d778",
+      "size": 71960,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.13-nemesis-package.zip.b64",
+      "version": "1.5.13",
+      "versionCode": 25
     },
     {
       "changelog": "V1.0.3 no demo, Settings EXIT, exit fix",
