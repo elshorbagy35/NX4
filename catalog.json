@@ -62,16 +62,16 @@
       "versionCode": 3
     },
     {
-      "changelog": "V1.0.4 VC11 fingerprint journal scrub gates",
+      "changelog": "V1.0.5 VC12 thresholds error codes backup gate",
       "descriptor": "1.2",
       "id": "com.nx4cleaner",
       "minNemesis": "1.17.4",
       "name": "NX4 Cleaner",
-      "sha256": "1c6903a4345eb2c9b9a5e1fc5eb0c4848aff7573906fe5a3b17070e03841f9e8",
-      "size": 200291,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.4-nemesis-package.zip.b64",
-      "version": "1.0.4",
-      "versionCode": 11
+      "sha256": "2505dded0c3ae07cc1bd50b942736c5db6b457bcd0128e8e558eae7676678c84",
+      "size": 204610,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.5-nemesis-package.zip.b64",
+      "version": "1.0.5",
+      "versionCode": 12
     },
     {
       "changelog": "V0.1.23 vc24 backup+parked, rollback seq",
@@ -110,16 +110,16 @@
       "versionCode": 12
     },
     {
-      "changelog": "V1.5.9 VC21 smoothness adaptive polling",
+      "changelog": "V1.5.8 VC20 Store design CHECK SCAN FORCE progress",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "1a3332f4f7710fdea134bccb3b1d19f67827870ecbb43bd5e72c43e7d00c141e",
-      "size": 67901,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.9-nemesis-package.zip.b64",
-      "version": "1.5.9",
-      "versionCode": 21
+      "sha256": "ba82b54fad7ae1ede12f3b7aacca7ca6740346fa1d2d346bc1a4bab794e077bf",
+      "size": 68145,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.8-nemesis-package.zip.b64",
+      "version": "1.5.8",
+      "versionCode": 20
     },
     {
       "changelog": "V1.0.3 no demo, Settings EXIT, exit fix",
