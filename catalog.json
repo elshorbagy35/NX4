@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 85,
+  "catalogVersion": 86,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -62,28 +62,28 @@
       "versionCode": 3
     },
     {
-      "changelog": "V1.0.5 VC12 thresholds error codes backup gate",
+      "changelog": "V1.0.6 VC13 flat latest reports export proof",
       "descriptor": "1.2",
       "id": "com.nx4cleaner",
       "minNemesis": "1.17.4",
       "name": "NX4 Cleaner",
-      "sha256": "2505dded0c3ae07cc1bd50b942736c5db6b457bcd0128e8e558eae7676678c84",
-      "size": 204610,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.5-nemesis-package.zip.b64",
-      "version": "1.0.5",
-      "versionCode": 12
+      "sha256": "bdae74fb445eb7cbc4fbdbb567b9596665b8b08e9b406d36764a21c601c5980d",
+      "size": 204838,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.6-nemesis-package.zip.b64",
+      "version": "1.0.6",
+      "versionCode": 13
     },
     {
-      "changelog": "V0.1.25 vc26 CP detection launch registry fix",
+      "changelog": "V0.1.26 vc27 nested Cleaner reports in log bundle",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "NX4 Store",
-      "sha256": "d9f07d406449d866459113e3185f7f27035bc7632c917ab45f3e0c015feba68a",
-      "size": 89355,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.25-vc26-nemesis-package.zip.b64",
-      "version": "0.1.25",
-      "versionCode": 26
+      "sha256": "7ec74661beb080d591bcb59046d513fd3e59faf48f4bbb237e8e824d3679376e",
+      "size": 89638,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.26-vc27-nemesis-package.zip.b64",
+      "version": "0.1.26",
+      "versionCode": 27
     },
     {
       "changelog": "V1.0.0 VC01 first real probe, descriptor 1.2",
