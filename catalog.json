@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 70,
+  "catalogVersion": 71,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -74,16 +74,16 @@
       "versionCode": 11
     },
     {
-      "changelog": "V0.1.22 vc23 update detection fix",
+      "changelog": "V0.1.23 vc24 backup+parked, rollback seq",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "NX4 Store",
-      "sha256": "448d18e0fdbe7db6dbbf834b0ae4a685b83b8e36e30ea3d8edccfe1019e3b3ec",
-      "size": 86849,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.22-vc23-nemesis-package.zip.b64",
-      "version": "0.1.22",
-      "versionCode": 23
+      "sha256": "71d1f66acd099c306c03164140b1c182f170d7b08d2f104bf52001cb02c2c62b",
+      "size": 90945,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.23-vc24-nemesis-package.zip.b64",
+      "version": "0.1.23",
+      "versionCode": 24
     },
     {
       "changelog": "V1.0.0 VC01 first real probe, descriptor 1.2",
