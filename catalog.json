@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 112,
+  "catalogVersion": 113,
   "packages": [
     {
-      "changelog": "vc238 logging removed, NX4-Logs central",
+      "changelog": "vc240 profile gate, drag slider, backup warn",
       "descriptor": "1.2",
       "id": "com.elshorbagy.nperformance",
       "minNemesis": "1.17.4",
       "name": "N-Performance",
-      "sha256": "17da55f939949164afb31d9848bbf92961336a26ae66cde0d1343b605327c2ec",
-      "size": 2627801,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.elshorbagy.nperformance-2.0.4-nemesis-package.zip.b64",
-      "version": "2.0.4",
-      "versionCode": 238
+      "sha256": "b0e27de529798c8f1317e22e172bcbdedcfb46147f2a03d74540a6fc027d3340",
+      "size": 2627797,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.elshorbagy.nperformance-2.0.6-nemesis-package.zip.b64",
+      "version": "2.0.6",
+      "versionCode": 240
     },
     {
       "changelog": "MIT FloatNav; settings survive update; car untested",
