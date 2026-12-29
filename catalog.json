@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 103,
+  "catalogVersion": 104,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -26,16 +26,16 @@
       "versionCode": 10
     },
     {
-      "changelog": "VC38 central logs, guarded exit",
+      "changelog": "VC39 return-to-MAIN audit + warn alerts",
       "descriptor": "1.2",
       "id": "com.ntucson",
       "minNemesis": "1.17.4",
       "name": "N-TUCSON",
-      "sha256": "6b39cbfb23889a274a7c116fa658db311f5aebe55163e572eb92a345d0f65fb4",
-      "size": 2567967,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.3-nemesis-package.zip.b64",
-      "version": "1.0.3",
-      "versionCode": 38
+      "sha256": "129634e7a49f5d93db657228fb384e782fa6383b04a3379a581645e6c225b71a",
+      "size": 2569041,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.4-nemesis-package.zip.b64",
+      "version": "1.0.4",
+      "versionCode": 39
     },
     {
       "changelog": "1.15.14 warn/error alerts auto-dismiss, keep last",
