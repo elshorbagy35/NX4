@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 97,
+  "catalogVersion": 98,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -74,16 +74,16 @@
       "versionCode": 29
     },
     {
-      "changelog": "V1.5.19 VC31 DISCONNECT button coolant 0167 fix",
+      "changelog": "V1.5.20 VC32 manual connect, no auto-close, FC payload calibration",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "37d784d609882f7b95b5d0b2f45b5edbe4a14a63421003fbd3462eeb26f6ba1b",
-      "size": 80252,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.19-nemesis-package.zip.b64",
-      "version": "1.5.19",
-      "versionCode": 31
+      "sha256": "6131ed13d435c3c79f8a9157c6c6be39391ca489d3733ce1c30a4d223a2fe3ee",
+      "size": 81586,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.20-nemesis-package.zip.b64",
+      "version": "1.5.20",
+      "versionCode": 32
     },
     {
       "changelog": "vc32 warn colours + beep, 2 pages",
