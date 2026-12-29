@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 71,
+  "catalogVersion": 72,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -194,16 +194,16 @@
       "versionCode": 1
     },
     {
-      "changelog": "V1.0.0 VC1 first OBD-Dash build",
+      "changelog": "V1.1.1 VC3 speed smoothness enhance",
       "descriptor": "1.2",
       "id": "nx4.obddash",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD-Dash",
-      "sha256": "0480b4f6f740b19967e60009d4a19bf9c244e95d6a9b353f3430d5b1b8584730",
-      "size": 58772,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.obddash-1.0.0-nemesis-package.zip.b64",
-      "version": "1.0.0",
-      "versionCode": 1
+      "sha256": "4c24f10d65a1801625de386f4e648f2ba171babfe4d5dcc4531126a8ed786bf6",
+      "size": 91577,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.obddash-1.1.1-nemesis-package.zip.b64",
+      "version": "1.1.1",
+      "versionCode": 3
     },
     {
       "changelog": "vc85: NX4 port renumber 0.4.12, DCT only",
