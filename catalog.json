@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 81,
+  "catalogVersion": 82,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -110,16 +110,16 @@
       "versionCode": 12
     },
     {
-      "changelog": "V1.5.11 VC23 EXPORT stays in app",
+      "changelog": "V1.5.12 VC24 full sweep + disconnect fix",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "72d2ee30b754dd1a73199996136ab6c0fd0ac7836123126b7a0f211057657e39",
-      "size": 69987,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.11-nemesis-package.zip.b64",
-      "version": "1.5.11",
-      "versionCode": 23
+      "sha256": "da7f976a6012d26f8e2dc864ba9408b13748077dae203e3202c44a8e339134e6",
+      "size": 71041,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.12-nemesis-package.zip.b64",
+      "version": "1.5.12",
+      "versionCode": 24
     },
     {
       "changelog": "V1.0.3 no demo, Settings EXIT, exit fix",
