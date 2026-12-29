@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 101,
+  "catalogVersion": 102,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -86,16 +86,16 @@
       "versionCode": 32
     },
     {
-      "changelog": "vc35 direct OBD auto-connect + watchdog",
+      "changelog": "vc36 TPMS one circle, knock O2 DTC",
       "descriptor": "1.2",
       "id": "com.nx4twin",
       "minNemesis": "1.17.4",
-      "name": "N-Twin",
-      "sha256": "8fbd9ec1722cff9e49eecd170299d65a3134ee16be9408fbd04f2771de0a9fbd",
-      "size": 299839,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.4.5-nemesis-package.zip.b64",
-      "version": "1.4.5",
-      "versionCode": 35
+      "name": "N-OBD",
+      "sha256": "f8be3f1518971af8a748d927dda758ba28c4638e9e904fa22edb889faecfebe3",
+      "size": 300631,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.3.6-nemesis-package.zip.b64",
+      "version": "1.3.6",
+      "versionCode": 36
     },
     {
       "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
