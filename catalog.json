@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 90,
+  "catalogVersion": 91,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -108,6 +108,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4lumen-1.0.2-nemesis-package.zip.b64",
       "version": "1.0.2",
       "versionCode": 12
+    },
+    {
+      "changelog": "V1.0.1 VC2 proven NX4 routes",
+      "descriptor": "1.2",
+      "id": "com.nx4obd.palisade",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Palisade OBD",
+      "sha256": "6b820d4470c26296d0f551cd66c93c4b8dd045a308b79e4e9bbdfa265bfb27c4",
+      "size": 66996,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.palisade-1.0.1-nemesis-package.zip.b64",
+      "version": "1.0.1",
+      "versionCode": 2
     },
     {
       "changelog": "VC29 deep sweep module DTC Mode06/09 freeze, faster",
