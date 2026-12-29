@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 111,
+  "catalogVersion": 112,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -38,16 +38,16 @@
       "versionCode": 39
     },
     {
-      "changelog": "1.15.15 timing display-only, battery smart-charge fix",
+      "changelog": "1.15.16 gear R, alert accumulator, stale-safe",
       "descriptor": "1.2",
       "id": "com.nx4.litedash",
       "minNemesis": "1.17.4",
       "name": "LiteDash",
-      "sha256": "35800799d55507542daec9796479523bc9f9556d2c4eab38cbff238e1d26704d",
-      "size": 47951,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.litedash-1.15.15-nemesis-package.zip.b64",
-      "version": "1.15.15",
-      "versionCode": 11501104
+      "sha256": "f80d61adacae663fca77dd03adfa1a0cd17f064a0e137ea91473393271ac9ee4",
+      "size": 49600,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.litedash-1.15.16-nemesis-package.zip.b64",
+      "version": "1.15.16",
+      "versionCode": 11501105
     },
     {
       "changelog": "V1.0.2 VC03 Numen pairing fix",
