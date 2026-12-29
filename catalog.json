@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 89,
+  "catalogVersion": 90,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -110,16 +110,16 @@
       "versionCode": 12
     },
     {
-      "changelog": "VC28 no-reply routes fixed, all supported PIDs",
+      "changelog": "VC29 deep sweep module DTC Mode06/09 freeze, faster",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "3165b61ba91e94e87d49a0794235f20614b3a37723cbadcc42f274f74cf15eab",
-      "size": 74074,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.16-nemesis-package.zip.b64",
-      "version": "1.5.16",
-      "versionCode": 28
+      "sha256": "73f8f9076672ed510127ab9f5bc720ab4f95f13054d2b087eac56890da3ac84c",
+      "size": 78474,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.17-nemesis-package.zip.b64",
+      "version": "1.5.17",
+      "versionCode": 29
     },
     {
       "changelog": "V1.0.3 no demo, Settings EXIT, exit fix",
