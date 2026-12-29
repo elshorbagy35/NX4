@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 116,
+  "catalogVersion": 117,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -35,6 +35,18 @@
       "size": 2569041,
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.4-nemesis-package.zip.b64",
       "version": "1.0.4",
+      "versionCode": 39
+    },
+    {
+      "changelog": "0.2.10 vc39 audit fixes, flat diag",
+      "descriptor": "1.2",
+      "id": "com.nx4.cptunnel",
+      "minNemesis": "1.17.4",
+      "name": "CP-Tunnel",
+      "sha256": "f4c111c7a6af251eb19bcbbb9497537639e29dd99f4ce24d5b90306a9415ed5f",
+      "size": 78692,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.10-nemesis-package.zip.b64",
+      "version": "0.2.10",
       "versionCode": 39
     },
     {
@@ -86,16 +98,16 @@
       "versionCode": 30
     },
     {
-      "changelog": "V1.5.20 VC32 manual connect, no auto-close, FC payload calibration",
+      "changelog": "V1.5.25 VC37 arbiter, FC matrix, alert engine, USB auto-export",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "6131ed13d435c3c79f8a9157c6c6be39391ca489d3733ce1c30a4d223a2fe3ee",
-      "size": 81586,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.20-nemesis-package.zip.b64",
-      "version": "1.5.20",
-      "versionCode": 32
+      "sha256": "ba7a3cbbb2aa424b12086d8630b4d5d1398b5a69e27c1148ede989ab30ce77d0",
+      "size": 111663,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.25-nemesis-package.zip.b64",
+      "version": "1.5.25",
+      "versionCode": 37
     },
     {
       "changelog": "vc41 readings tab + rename",
@@ -168,18 +180,6 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/bluetooth.pan-3.0.0.zip.b64",
       "version": "3.0.0",
       "versionCode": 300
-    },
-    {
-      "changelog": "0.2.10 vc39 audit fixes, flat diag",
-      "descriptor": "1.2",
-      "id": "com.nx4.cptunnel",
-      "minNemesis": "1.17.4",
-      "name": "CP-Tunnel",
-      "sha256": "f4c111c7a6af251eb19bcbbb9497537639e29dd99f4ce24d5b90306a9415ed5f",
-      "size": 78692,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.10-nemesis-package.zip.b64",
-      "version": "0.2.10",
-      "versionCode": 39
     }
   ]
 }
