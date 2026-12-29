@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 109,
+  "catalogVersion": 110,
   "packages": [
     {
       "changelog": "vc238 logging removed, NX4-Logs central",
@@ -62,16 +62,16 @@
       "versionCode": 3
     },
     {
-      "changelog": "V1.0.6 VC13 flat latest reports export proof",
+      "changelog": "V1.0.7 VC14 fingerprint car-values fix",
       "descriptor": "1.2",
       "id": "com.nx4cleaner",
       "minNemesis": "1.17.4",
       "name": "NX4 Cleaner",
-      "sha256": "bdae74fb445eb7cbc4fbdbb567b9596665b8b08e9b406d36764a21c601c5980d",
-      "size": 204838,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.6-nemesis-package.zip.b64",
-      "version": "1.0.6",
-      "versionCode": 13
+      "sha256": "29183775282e5dc4083ab354d817f069d3735a1ce7def4628e4bce23654665a7",
+      "size": 205124,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.7-nemesis-package.zip.b64",
+      "version": "1.0.7",
+      "versionCode": 14
     },
     {
       "changelog": "V0.1.29 vc30 log/catalog fixes, crash scan, upload queue",
