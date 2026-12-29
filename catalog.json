@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 115,
+  "catalogVersion": 116,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -170,16 +170,16 @@
       "versionCode": 300
     },
     {
-      "changelog": "0.2.9 vc38 scan 7892/7893",
+      "changelog": "0.2.10 vc39 audit fixes, flat diag",
       "descriptor": "1.2",
       "id": "com.nx4.cptunnel",
       "minNemesis": "1.17.4",
       "name": "CP-Tunnel",
-      "sha256": "ea03b037e3283e6e5c43b233647cd95ab143922d1d6da6191410c97387cafdae",
-      "size": 77574,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.9-nemesis-package.zip.b64",
-      "version": "0.2.9",
-      "versionCode": 38
+      "sha256": "f4c111c7a6af251eb19bcbbb9497537639e29dd99f4ce24d5b90306a9415ed5f",
+      "size": 78692,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.10-nemesis-package.zip.b64",
+      "version": "0.2.10",
+      "versionCode": 39
     }
   ]
 }
