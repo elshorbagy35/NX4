@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 124,
+  "catalogVersion": 125,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -98,16 +98,16 @@
       "versionCode": 31
     },
     {
-      "changelog": "VC38 host-FC default, tails, engine-hours",
+      "changelog": "VC40 Faults page, clear all, EXIT fix",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "8334e3b86d081a2734f1508f14765cdcbcabad5e30ec5c7cf51c404eeb468544",
-      "size": 112932,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.26-nemesis-package.zip.b64",
-      "version": "1.5.26",
-      "versionCode": 38
+      "sha256": "653d1ff7dad6fda9748e7f3b89ccd7a4ffe19b3be05a572e435e9c3c0a5b0dde",
+      "size": 116385,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.28-nemesis-package.zip.b64",
+      "version": "1.5.28",
+      "versionCode": 40
     },
     {
       "changelog": "vc44 economy absent LAST never 0.0",
