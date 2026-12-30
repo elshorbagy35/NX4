@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 121,
+  "catalogVersion": 122,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -134,16 +134,16 @@
       "versionCode": 41
     },
     {
-      "changelog": "GPL-3.0 HeliBoard; globe EN/AR fix; emulator PASS",
+      "changelog": "GPL-3.0 HeliBoard 1.0.14 vc4310 mirror-direct fix",
       "descriptor": "1.1",
       "id": "helium314.keyboard",
       "minNemesis": "1.17.4",
       "name": "HeliBoard",
-      "sha256": "78fc2207eade90bf4fc804fadd754a14b9247ceb540b024c7e0ac8ee799e8776",
-      "size": 2926666,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.7-nemesis-package.zip.b64",
-      "version": "1.0.7",
-      "versionCode": 4303
+      "sha256": "eece020c1e4ffa940f72c3ad9eb08828bbfa52c937a45223ea094e826e8ee0d1",
+      "size": 2929132,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.14-nemesis-package.zip.b64",
+      "version": "1.0.14",
+      "versionCode": 4310
     },
     {
       "changelog": "V1.1.1 VC3 speed smoothness enhance",
