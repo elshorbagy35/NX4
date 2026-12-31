@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 131,
+  "catalogVersion": 132,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -204,6 +204,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/yawl.usb.tether-0.2.4.zip.b64",
       "version": "0.2.4",
       "versionCode": 24
+    },
+    {
+      "changelog": "1.3.0 vc4 UX v4 Master EXIT plain words",
+      "descriptor": "1.2",
+      "id": "nx4.arbiter",
+      "minNemesis": "1.17.4",
+      "name": "Connection Manager",
+      "sha256": "3ece8497aa92b06a7133bcb62d26a2b0a9a95aa0aa76e86d25fa98c71dc88573",
+      "size": 1146990,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.arbiter-1.3.0.zip.b64",
+      "version": "1.3.0",
+      "versionCode": 4
     }
   ]
 }
