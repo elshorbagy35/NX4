@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 130,
+  "catalogVersion": 131,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -110,16 +110,16 @@
       "versionCode": 41
     },
     {
-      "changelog": "vc46 overlay text centred fix",
+      "changelog": "vc47 EXIT on OBD and Watchdog",
       "descriptor": "1.2",
       "id": "com.nx4twin",
       "minNemesis": "1.17.4",
       "name": "N-TWIN OBD",
-      "sha256": "48a1215c021ba7595783ec3cbc2ba102da4fa0e5e783d7012c6047a71a56f4e4",
-      "size": 306991,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.4.6-nemesis-package.zip.b64",
-      "version": "1.4.6",
-      "versionCode": 46
+      "sha256": "e59d8cd427833431a5b425ec6ed852eba4045da0597a8470f887111580778599",
+      "size": 307169,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.4.7-nemesis-package.zip.b64",
+      "version": "1.4.7",
+      "versionCode": 47
     },
     {
       "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
