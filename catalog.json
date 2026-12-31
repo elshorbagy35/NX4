@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 128,
+  "catalogVersion": 129,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -86,16 +86,16 @@
       "versionCode": 14
     },
     {
-      "changelog": "V0.1.30 vc31 log collect fix, no skipped files",
+      "changelog": "V0.1.31 vc32 No auto-install - updates wait for your tap",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "NX4 Store",
-      "sha256": "6af3e30ccc95fb2d65528c72e39d1eaa69312d21948020245cd9cd202cfa12c5",
-      "size": 93427,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.30-vc31-nemesis-package.zip.b64",
-      "version": "0.1.30",
-      "versionCode": 31
+      "sha256": "f654122ab17edfdb93dfeae2b5f939c6a713f644c61596aa2167ae82057d205a",
+      "size": 93160,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.31-vc32-nemesis-package.zip.b64",
+      "version": "0.1.31",
+      "versionCode": 32
     },
     {
       "changelog": "VC41 v3 scanner CONNECT/START/STOP fault RCA",
