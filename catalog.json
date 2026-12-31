@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 133,
+  "catalogVersion": 134,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -216,6 +216,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.arbiter-1.4.3.zip.b64",
       "version": "1.4.3",
       "versionCode": 8
+    },
+    {
+      "changelog": "V1.0.6 VC7 overlay EXIT fix, OIL TEMP, clean UI",
+      "descriptor": "1.2",
+      "id": "com.nx4obd.palisade",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Palisade OBD",
+      "sha256": "5464900befe9a26f4c56f73fda806d62e352e642f32d9ed6123a099a90f411d1",
+      "size": 72036,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.palisade-1.0.6-nemesis-package.zip.b64",
+      "version": "1.0.6",
+      "versionCode": 7
     }
   ]
 }
