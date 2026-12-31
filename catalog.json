@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 129,
+  "catalogVersion": 130,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -110,16 +110,16 @@
       "versionCode": 41
     },
     {
-      "changelog": "vc45 Genesis VW R design",
+      "changelog": "vc46 overlay text centred fix",
       "descriptor": "1.2",
       "id": "com.nx4twin",
       "minNemesis": "1.17.4",
       "name": "N-TWIN OBD",
-      "sha256": "72f445ef65d8cd48ccd1746bf4fe0313d23bb4fc03b23b563811b9b6ad6b6d66",
-      "size": 306988,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.4.5-nemesis-package.zip.b64",
-      "version": "1.4.5",
-      "versionCode": 45
+      "sha256": "48a1215c021ba7595783ec3cbc2ba102da4fa0e5e783d7012c6047a71a56f4e4",
+      "size": 306991,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.4.6-nemesis-package.zip.b64",
+      "version": "1.4.6",
+      "versionCode": 46
     },
     {
       "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
