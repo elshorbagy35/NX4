@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 126,
+  "catalogVersion": 127,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -192,6 +192,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/projection.carplay-ultra-1.0.1-v040-route2-seat.zip.b64",
       "version": "1.0.1",
       "versionCode": 101
+    },
+    {
+      "changelog": "AGPL YAWL USB Tether 0.2.4, phone internet over USB",
+      "descriptor": "1.2",
+      "id": "yawl.usb.tether",
+      "minNemesis": "1.17.4",
+      "name": "YAWL USB Tether",
+      "sha256": "1f796398ff3721e2e87a2ed339a0186a1de1ad9b9a86b63cd81b7a3df943c419",
+      "size": 2651400,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/yawl.usb.tether-0.2.4.zip.b64",
+      "version": "0.2.4",
+      "versionCode": 24
     }
   ]
 }
