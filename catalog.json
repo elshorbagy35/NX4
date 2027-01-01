@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 145,
+  "catalogVersion": 146,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -35,18 +35,6 @@
       "size": 2569041,
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.4-nemesis-package.zip.b64",
       "version": "1.0.4",
-      "versionCode": 39
-    },
-    {
-      "changelog": "0.2.10 vc39 audit fixes, flat diag",
-      "descriptor": "1.2",
-      "id": "com.nx4.cptunnel",
-      "minNemesis": "1.17.4",
-      "name": "CP-Tunnel",
-      "sha256": "f4c111c7a6af251eb19bcbbb9497537639e29dd99f4ce24d5b90306a9415ed5f",
-      "size": 78692,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.cptunnel-0.2.10-nemesis-package.zip.b64",
-      "version": "0.2.10",
       "versionCode": 39
     },
     {
