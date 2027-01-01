@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 141,
+  "catalogVersion": 142,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -110,16 +110,16 @@
       "versionCode": 17
     },
     {
-      "changelog": "V1.0.6 VC7 overlay EXIT fix, OIL TEMP, clean UI",
+      "changelog": "V1.0.7 VC8 Deep Ocean icon only",
       "descriptor": "1.2",
       "id": "com.nx4obd.palisade",
       "minNemesis": "1.17.4",
       "name": "NX4 Palisade OBD",
-      "sha256": "5464900befe9a26f4c56f73fda806d62e352e642f32d9ed6123a099a90f411d1",
-      "size": 72036,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.palisade-1.0.6-nemesis-package.zip.b64",
-      "version": "1.0.6",
-      "versionCode": 7
+      "sha256": "d6ee0ff1c2595b67f957941801bea182d69da4a824b82d94a80a0ceb9ea8131c",
+      "size": 116922,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.palisade-1.0.7-nemesis-package.zip.b64",
+      "version": "1.0.7",
+      "versionCode": 8
     },
     {
       "changelog": "VC41 v3 scanner CONNECT/START/STOP fault RCA",
