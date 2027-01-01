@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 136,
+  "catalogVersion": 137,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -194,16 +194,16 @@
       "versionCode": 102
     },
     {
-      "changelog": "AGPL YAWL USB Tether 0.2.4, phone internet over USB",
+      "changelog": "AGPL YAWL USB Tether 0.2.5, DNS fix, phone internet over USB",
       "descriptor": "1.2",
       "id": "yawl.usb.tether",
       "minNemesis": "1.17.4",
       "name": "YAWL USB Tether",
-      "sha256": "1f796398ff3721e2e87a2ed339a0186a1de1ad9b9a86b63cd81b7a3df943c419",
-      "size": 2651400,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/yawl.usb.tether-0.2.4.zip.b64",
-      "version": "0.2.4",
-      "versionCode": 24
+      "sha256": "0a10590e8a77dc1368dd842ed4df69951d8fa7c7418f158512f15c9183916f23",
+      "size": 2652349,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/yawl.usb.tether-0.2.5.zip.b64",
+      "version": "0.2.5",
+      "versionCode": 25
     },
     {
       "changelog": "1.4.4 vc9 Detail projection link state",
