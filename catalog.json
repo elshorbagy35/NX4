@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 135,
+  "catalogVersion": 136,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -206,16 +206,16 @@
       "versionCode": 24
     },
     {
-      "changelog": "1.4.3 vc8 three transports, toggles activate assignments",
+      "changelog": "1.4.4 vc9 Detail projection link state",
       "descriptor": "1.2",
       "id": "nx4.arbiter",
       "minNemesis": "1.17.4",
       "name": "Connection Manager",
-      "sha256": "f4ecd0ac5d0cfd2ef6576f3bbeddd2851ab822cda1d75875f8abf851fe1dc9c0",
-      "size": 1149566,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.arbiter-1.4.3.zip.b64",
-      "version": "1.4.3",
-      "versionCode": 8
+      "sha256": "103f2447f58a3329c5a3620fecd823536a4b3db75518ac5ea758b9d14dc28411",
+      "size": 1150028,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.arbiter-1.4.4.zip.b64",
+      "version": "1.4.4",
+      "versionCode": 9
     },
     {
       "changelog": "V1.0.6 VC7 overlay EXIT fix, OIL TEMP, clean UI",
