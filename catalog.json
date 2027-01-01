@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 147,
+  "catalogVersion": 148,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -156,18 +156,6 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.15-nemesis-package.zip.b64",
       "version": "1.0.15",
       "versionCode": 4311
-    },
-    {
-      "changelog": "1.4.5 vc10 Deep Ocean icon",
-      "descriptor": "1.2",
-      "id": "nx4.arbiter",
-      "minNemesis": "1.17.4",
-      "name": "Connection Manager",
-      "sha256": "2ae1d7b06b6bf2bbbc22ef4d69087ab91d2fba0815b75b05817df594193b54f9",
-      "size": 1175883,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.arbiter-1.4.5.zip.b64",
-      "version": "1.4.5",
-      "versionCode": 10
     },
     {
       "changelog": "V1.1.6 VC8 Deep Ocean icon, confirmed-only alerts",
