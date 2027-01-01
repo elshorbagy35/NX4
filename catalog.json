@@ -1,17 +1,17 @@
 {
-  "catalogVersion": 137,
+  "catalogVersion": 138,
   "packages": [
     {
-      "changelog": "vc240 profile gate, drag slider, backup warn",
+      "changelog": "2.0.7 vc241 Deep Ocean icon",
       "descriptor": "1.2",
       "id": "com.elshorbagy.nperformance",
       "minNemesis": "1.17.4",
       "name": "N-Performance",
-      "sha256": "b0e27de529798c8f1317e22e172bcbdedcfb46147f2a03d74540a6fc027d3340",
-      "size": 2627797,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.elshorbagy.nperformance-2.0.6-nemesis-package.zip.b64",
-      "version": "2.0.6",
-      "versionCode": 240
+      "sha256": "9570ee29ae578986f3d7c51f4c748ca15dcbf6aa3e9db3c4c4522b8cf81186c1",
+      "size": 2631258,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.elshorbagy.nperformance-2.0.7-nemesis-package.zip.b64",
+      "version": "2.0.7",
+      "versionCode": 241
     },
     {
       "changelog": "MIT FloatNav; settings survive update; car untested",
