@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 134,
+  "catalogVersion": 135,
   "packages": [
     {
       "changelog": "vc240 profile gate, drag slider, backup warn",
@@ -182,16 +182,16 @@
       "versionCode": 300
     },
     {
-      "changelog": "Seat heat+vent layout A default (2026-12-26)",
+      "changelog": "Enable ordering + stale-state clear (2027-01-01)",
       "descriptor": "1.3",
       "id": "projection.carplay-ultra",
       "minNemesis": "1.18",
       "name": "CarPlay Ultra",
-      "sha256": "08b11360b031415b071da680a2a27e1a7a749b6cec75451ebf406c88485d711f",
-      "size": 537080,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/projection.carplay-ultra-1.0.1-v040-route2-seat.zip.b64",
+      "sha256": "59661d3ec1f2aa2ee66a6d3642697e042726b1b9ebcfa31003abc235ef47e992",
+      "size": 537210,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/projection.carplay-ultra-1.0.1-v040-route2-seat-fix2.zip.b64",
       "version": "1.0.1",
-      "versionCode": 101
+      "versionCode": 102
     },
     {
       "changelog": "AGPL YAWL USB Tether 0.2.4, phone internet over USB",
