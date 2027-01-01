@@ -74,16 +74,16 @@
       "versionCode": 3
     },
     {
-      "changelog": "V1.0.8 VC15 Deep Ocean icon only",
+      "changelog": "V1.0.7 VC14 fingerprint car-values fix",
       "descriptor": "1.2",
       "id": "com.nx4cleaner",
       "minNemesis": "1.17.4",
       "name": "NX4 Cleaner",
-      "sha256": "65de7f4a8845fdb30fb7d67e66071bb1951cceca317157071babfe35d56e9270",
-      "size": 233124,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.8-nemesis-package.zip.b64",
-      "version": "1.0.8",
-      "versionCode": 15
+      "sha256": "29183775282e5dc4083ab354d817f069d3735a1ce7def4628e4bce23654665a7",
+      "size": 205124,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cleaner-1.0.7-nemesis-package.zip.b64",
+      "version": "1.0.7",
+      "versionCode": 14
     },
     {
       "changelog": "V0.1.31 vc32 No auto-install - updates wait for your tap",
@@ -96,6 +96,30 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-0.1.31-vc32-nemesis-package.zip.b64",
       "version": "0.1.31",
       "versionCode": 32
+    },
+    {
+      "changelog": "1.0.6 VC17 Deep Ocean icon",
+      "descriptor": "1.2",
+      "id": "com.nx4lumen",
+      "minNemesis": "1.17.4",
+      "name": "NX4-Lumen",
+      "sha256": "605b8d7056a84afcbd61aaaad1b89300d8f0447401fd5a998c1638263d1f45ca",
+      "size": 162562,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4lumen-1.0.6-nemesis-package.zip.b64",
+      "version": "1.0.6",
+      "versionCode": 17
+    },
+    {
+      "changelog": "V1.0.6 VC7 overlay EXIT fix, OIL TEMP, clean UI",
+      "descriptor": "1.2",
+      "id": "com.nx4obd.palisade",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Palisade OBD",
+      "sha256": "5464900befe9a26f4c56f73fda806d62e352e642f32d9ed6123a099a90f411d1",
+      "size": 72036,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.palisade-1.0.6-nemesis-package.zip.b64",
+      "version": "1.0.6",
+      "versionCode": 7
     },
     {
       "changelog": "VC41 v3 scanner CONNECT/START/STOP fault RCA",
@@ -144,6 +168,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.14-nemesis-package.zip.b64",
       "version": "1.0.14",
       "versionCode": 4310
+    },
+    {
+      "changelog": "1.4.4 vc9 Detail projection link state",
+      "descriptor": "1.2",
+      "id": "nx4.arbiter",
+      "minNemesis": "1.17.4",
+      "name": "Connection Manager",
+      "sha256": "103f2447f58a3329c5a3620fecd823536a4b3db75518ac5ea758b9d14dc28411",
+      "size": 1150028,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.arbiter-1.4.4.zip.b64",
+      "version": "1.4.4",
+      "versionCode": 9
     },
     {
       "changelog": "V1.1.1 VC3 speed smoothness enhance",
@@ -204,30 +240,6 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/yawl.usb.tether-0.2.5.zip.b64",
       "version": "0.2.5",
       "versionCode": 25
-    },
-    {
-      "changelog": "1.4.4 vc9 Detail projection link state",
-      "descriptor": "1.2",
-      "id": "nx4.arbiter",
-      "minNemesis": "1.17.4",
-      "name": "Connection Manager",
-      "sha256": "103f2447f58a3329c5a3620fecd823536a4b3db75518ac5ea758b9d14dc28411",
-      "size": 1150028,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/nx4.arbiter-1.4.4.zip.b64",
-      "version": "1.4.4",
-      "versionCode": 9
-    },
-    {
-      "changelog": "V1.0.6 VC7 overlay EXIT fix, OIL TEMP, clean UI",
-      "descriptor": "1.2",
-      "id": "com.nx4obd.palisade",
-      "minNemesis": "1.17.4",
-      "name": "NX4 Palisade OBD",
-      "sha256": "5464900befe9a26f4c56f73fda806d62e352e642f32d9ed6123a099a90f411d1",
-      "size": 72036,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.palisade-1.0.6-nemesis-package.zip.b64",
-      "version": "1.0.6",
-      "versionCode": 7
     }
   ]
 }
