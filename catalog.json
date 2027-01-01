@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 143,
+  "catalogVersion": 144,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -158,16 +158,16 @@
       "versionCode": 41
     },
     {
-      "changelog": "GPL-3.0 HeliBoard 1.0.14 vc4310 mirror-direct fix",
+      "changelog": "GPL-3.0 HeliBoard 1.0.15 vc4311 clean Deep Ocean icon",
       "descriptor": "1.1",
       "id": "helium314.keyboard",
       "minNemesis": "1.17.4",
       "name": "HeliBoard",
-      "sha256": "eece020c1e4ffa940f72c3ad9eb08828bbfa52c937a45223ea094e826e8ee0d1",
-      "size": 2929132,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.14-nemesis-package.zip.b64",
-      "version": "1.0.14",
-      "versionCode": 4310
+      "sha256": "14fa83ea90a9cc3bb14d2723ffc382c288090b76e7011d45d521633b4e37a46b",
+      "size": 3037914,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/heliboard-1.0.15-nemesis-package.zip.b64",
+      "version": "1.0.15",
+      "versionCode": 4311
     },
     {
       "changelog": "1.4.4 vc9 Detail projection link state",
