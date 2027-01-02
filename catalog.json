@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 154,
+  "catalogVersion": 155,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -134,16 +134,16 @@
       "versionCode": 11
     },
     {
-      "changelog": "vc51 bug-hunt fixes",
+      "changelog": "vc52 speed/RPM original 64, 100 DPI default",
       "descriptor": "1.2",
       "id": "com.nx4twin",
       "minNemesis": "1.17.4",
       "name": "N-TWIN OBD",
-      "sha256": "b0e87250427fb9eb865fe687b8a4273f397b084b9f87b41312737d89d2b0f6c0",
-      "size": 349680,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.5.1-nemesis-package.zip.b64",
-      "version": "1.5.1",
-      "versionCode": 51
+      "sha256": "94e836fa96d7800a0f842d8847a18a089ba15ce0cf53593d302ec06ff5203d68",
+      "size": 349694,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.5.2-nemesis-package.zip.b64",
+      "version": "1.5.2",
+      "versionCode": 52
     },
     {
       "changelog": "V0.2.2 vc6 Deep Ocean icon",
