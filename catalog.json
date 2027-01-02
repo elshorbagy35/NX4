@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 156,
+  "catalogVersion": 157,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -134,16 +134,16 @@
       "versionCode": 11
     },
     {
-      "changelog": "vc52 speed/RPM original 64, 100 DPI default",
+      "changelog": "vc53 exact circles Cairo 77, S1-S7 SPORT",
       "descriptor": "1.2",
       "id": "com.nx4twin",
       "minNemesis": "1.17.4",
       "name": "N-TWIN OBD",
-      "sha256": "94e836fa96d7800a0f842d8847a18a089ba15ce0cf53593d302ec06ff5203d68",
-      "size": 349694,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.5.2-nemesis-package.zip.b64",
-      "version": "1.5.2",
-      "versionCode": 52
+      "sha256": "5829d3ecba449632cad9ec167b026a2ccdc56328e6d2df3bcb82aabab4809cb7",
+      "size": 388598,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.5.3-nemesis-package.zip.b64",
+      "version": "1.5.3",
+      "versionCode": 53
     },
     {
       "changelog": "V0.2.2 vc6 Deep Ocean icon",
