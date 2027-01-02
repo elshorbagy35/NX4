@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 151,
+  "catalogVersion": 152,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -122,16 +122,16 @@
       "versionCode": 41
     },
     {
-      "changelog": "vc50 native-first + oil host-FC",
+      "changelog": "vc51 bug-hunt fixes",
       "descriptor": "1.2",
       "id": "com.nx4twin",
       "minNemesis": "1.17.4",
       "name": "N-TWIN OBD",
-      "sha256": "3c20bda4226b4602d8827d494cd86da086beed3f4208ebe3ecf42d6b6d217f82",
-      "size": 347328,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.5.0-nemesis-package.zip.b64",
-      "version": "1.5.0",
-      "versionCode": 50
+      "sha256": "b0e87250427fb9eb865fe687b8a4273f397b084b9f87b41312737d89d2b0f6c0",
+      "size": 349680,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.5.1-nemesis-package.zip.b64",
+      "version": "1.5.1",
+      "versionCode": 51
     },
     {
       "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
