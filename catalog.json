@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 155,
+  "catalogVersion": 156,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -74,16 +74,16 @@
       "versionCode": 15
     },
     {
-      "changelog": "V1.0.3 vc39 B Minimal Pro 90% auto token DNS fix",
+      "changelog": "V1.0.5 vc41 P1+P2 token registry cache collector",
       "descriptor": "1.2",
       "id": "com.nx4cloudstore",
       "minNemesis": "1.17.4",
       "name": "TUCSON Store",
-      "sha256": "1f3ac50136da866a92e9d05c844593ac59b42f76f644540ba1653428ad1b1668",
-      "size": 124957,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-1.0.3-vc39-nemesis-package.zip.b64",
-      "version": "1.0.3",
-      "versionCode": 39
+      "sha256": "87aae733a56f036aaeb0410e951fbee54106156dda21c77888d1d7dcedd38d53",
+      "size": 129077,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4cloudstore-1.0.5-vc41-nemesis-package.zip.b64",
+      "version": "1.0.5",
+      "versionCode": 41
     },
     {
       "changelog": "1.0.6 VC17 Deep Ocean icon",
