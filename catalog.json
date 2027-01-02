@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 152,
+  "catalogVersion": 153,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -26,40 +26,40 @@
       "versionCode": 10
     },
     {
-      "changelog": "VC39 return-to-MAIN audit + warn alerts",
+      "changelog": "VC40 Deep Ocean icon",
       "descriptor": "1.2",
       "id": "com.ntucson",
       "minNemesis": "1.17.4",
       "name": "N-TUCSON",
-      "sha256": "129634e7a49f5d93db657228fb384e782fa6383b04a3379a581645e6c225b71a",
-      "size": 2569041,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.4-nemesis-package.zip.b64",
-      "version": "1.0.4",
-      "versionCode": 39
+      "sha256": "b172e2970d3062e1ecacee795e85e7350ffa2cfe6d38f5a4b78118c94823e4a6",
+      "size": 2587309,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.ntucson-1.0.5-nemesis-package.zip.b64",
+      "version": "1.0.5",
+      "versionCode": 40
     },
     {
-      "changelog": "1.15.16 gear R, alert accumulator, stale-safe",
+      "changelog": "1.15.17 Deep Ocean icon",
       "descriptor": "1.2",
       "id": "com.nx4.litedash",
       "minNemesis": "1.17.4",
       "name": "LiteDash",
-      "sha256": "f80d61adacae663fca77dd03adfa1a0cd17f064a0e137ea91473393271ac9ee4",
-      "size": 49600,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.litedash-1.15.16-nemesis-package.zip.b64",
-      "version": "1.15.16",
-      "versionCode": 11501105
+      "sha256": "29642bcbbbfcb13d9f248088bfede342937310e7fb6e809a2c66618b7aee4d18",
+      "size": 85509,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4.litedash-1.15.17-nemesis-package.zip.b64",
+      "version": "1.15.17",
+      "versionCode": 11501106
     },
     {
-      "changelog": "V1.0.2 VC03 Numen pairing fix",
+      "changelog": "V1.0.5 VC06 Deep Ocean icon",
       "descriptor": "1.2",
       "id": "com.nx4bodystatus",
       "minNemesis": "1.17.4",
       "name": "NX4 Body Status",
-      "sha256": "5004466f1de6976682d1d05c5da46ddceac876b69d5d50cb87dc29b3915d210f",
-      "size": 32143,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4bodystatus-1.0.2-nemesis-package.zip.b64",
-      "version": "1.0.2",
-      "versionCode": 3
+      "sha256": "b49453114faca431bcd8294a30d96ca253bec6683326bec83311b8403999f7ce",
+      "size": 63058,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4bodystatus-1.0.5-nemesis-package.zip.b64",
+      "version": "1.0.5",
+      "versionCode": 6
     },
     {
       "changelog": "V1.0.8 VC15 Deep Ocean icon only",
@@ -110,16 +110,16 @@
       "versionCode": 8
     },
     {
-      "changelog": "VC41 v3 scanner CONNECT/START/STOP fault RCA",
+      "changelog": "V1.5.31 VC43 Deep Ocean icon",
       "descriptor": "1.2",
       "id": "com.nx4obd.probe",
       "minNemesis": "1.17.4",
       "name": "NX4 OBD Probe",
-      "sha256": "80e1c447a71f3a1c62c09dd5a02b77d859d0d915123cc6c4e2fc12d10ad94066",
-      "size": 131984,
-      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.29-nemesis-package.zip.b64",
-      "version": "1.5.29",
-      "versionCode": 41
+      "sha256": "884bbd38ef7e3976822cfb667d58f56b08edd4b315b0df0e2829e9417312f2fe",
+      "size": 159994,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4obd.probe-1.5.31-nemesis-package.zip.b64",
+      "version": "1.5.31",
+      "versionCode": 43
     },
     {
       "changelog": "vc51 bug-hunt fixes",
