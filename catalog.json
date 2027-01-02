@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 153,
+  "catalogVersion": 154,
   "packages": [
     {
       "changelog": "2.0.7 vc241 Deep Ocean icon",
@@ -122,6 +122,18 @@
       "versionCode": 43
     },
     {
+      "changelog": "VC11 Deep Ocean icon only",
+      "descriptor": "1.2",
+      "id": "com.nx4orbit",
+      "minNemesis": "1.17.4",
+      "name": "N-Orbit",
+      "sha256": "df793d3f048dbc7c7567fad66ab3aa492ba38e0fd47f8dba465da384e64e5722",
+      "size": 335133,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4orbit-1.0.5-nemesis-package.zip.b64",
+      "version": "1.0.5",
+      "versionCode": 11
+    },
+    {
       "changelog": "vc51 bug-hunt fixes",
       "descriptor": "1.2",
       "id": "com.nx4twin",
@@ -132,6 +144,18 @@
       "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/com.nx4twin-1.5.1-nemesis-package.zip.b64",
       "version": "1.5.1",
       "versionCode": 51
+    },
+    {
+      "changelog": "V0.2.2 vc6 Deep Ocean icon",
+      "descriptor": "1.2",
+      "id": "dev.nx4.weatherbridge",
+      "minNemesis": "1.17.4",
+      "name": "NX4 Weather",
+      "sha256": "f686e031dfcbfb2d837a1f6b10825abf8c9949101ba90cc74e59db4e1f245438",
+      "size": 65382,
+      "url": "https://raw.githubusercontent.com/elshorbagy35/NX4/main/packages/dev.nx4.weatherbridge-0.2.2-nemesis-package.zip.b64",
+      "version": "0.2.2",
+      "versionCode": 6
     },
     {
       "changelog": "Ready sooner, 200% width, L/R swap, steadier sliders",
